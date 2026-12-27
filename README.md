@@ -6,8 +6,16 @@ A small C++ project comparing scalar and SIMD grayscale conversion with [Google 
 
 Requires a C++17 compiler and Google Highway (`libhwy`), discoverable through `pkg-config`.
 
+Put the input image at `images/natural.jpg` before running either program. Create the
+`images` folder first if it does not exist:
+
 ```sh
-make
+mkdir -p images
+# Copy your image to images/natural.jpg
+```
+
+```sh
+make 
 make run-scalar
 make run-highway
 ```
